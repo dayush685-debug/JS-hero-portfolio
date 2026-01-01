@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body class="bg-black text-white h-screen flex items-center justify-center">
+<h1 id="hero" class="text-6xl font-bold">DSA + JS Master</h1>
+<div id="cursor" class="fixed w-4 h-4 bg-blue-500 rounded-full pointer-events-none"></div>
+<script>
+document.addEventListener('mousemove', e => gsap.to('#cursor', {x: e.clientX, y: e.clientY, duration: 0.3}));
+gsap.from('#hero', {opacity: 0, scale: 0.8, duration: 1, delay: 0.5});
+</script>
+</body>
+</html>
